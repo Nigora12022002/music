@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css">
+</head>
+
+<body>
+    <style>
+        .img {
+            width: 300px;
+            height: 300px;
+        }
+        /* MUSIC LIST ROW STYLES */
+.music_list {
+    vertical-align: middle;
+    text-align: center;
+}
+
+/* Music title */
+.music_list h1 {
+    font-size: 18px;
+    margin: 0;
+    color: #2c3e50;
+    font-weight: 600;
+}
+
+/* Music image */
+.music_list img {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    object-fit: cover;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Play button */
+.music_list button {
+    padding: 8px 16px;
+    font-size: 14px;
+    background-color: #27ae60;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+.music_list button:hover {
+    background-color: #219150;
+}
+
+    </style>
+    <header class="header">
+    <div class="container">
+        <ul class="list">
+            <li class="list--item">
+                <h1 class="title">Qidiruv</h1>
+                <input class="inp_src" type="text" placeholder="Izlash...">
+            </li>
+        </ul>
+    </div>
+</header>
+
+    <div class="parent">
+        <div class="player">
+            <h1 class="name">Music player</h1>
+            <img class="img" src="" alt="">
+            <audio id="player"></audio>
+            <div class="buttpn__group">
+                <button class="prevBtn">Prev</button>
+                <button class="playBtn">Play</button>
+                <button class="puseBtn">Pausee</button>
+                <button class="nextBtn">Next</button>
+            </div>
+        </div>
+        <div class="time">
+            <span class="minut">00</span>: <span class="second">00</span>
+            <input type="range" id="progress" value="0">
+            <span class="duration">00:00</span>
+        </div>
+        <span class="ovozqimat">ovoz 100%</span> <input class="musicVolume" type="range" id="volume" min="0" max="100"
+            value="100">
+
+        <table class="lists">
+            <tr>
+                <th>name</th>
+                <th>img</th>
+                <th>music</th>
+            </tr>
+        </table>
+            
+    </div>
+
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
